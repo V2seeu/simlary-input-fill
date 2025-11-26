@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "智能文本填充助手",
+  "version": "1.0",
+  "description": "选中Input文本后，自动识别相似元素并批量填充。",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "css": ["style.css"],
+      "js": ["content.js"],
+      "run_at": "document_end",
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_title": "智能填充"
+  }
+}

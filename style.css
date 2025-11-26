@@ -1,0 +1,125 @@
+/* 悬浮按钮样式 */
+#smart-fill-btn {
+  position: absolute;
+  z-index: 999999;
+  display: none; /* 默认隐藏 */
+  cursor: pointer;
+  background-color: #4285f4; /* 谷歌蓝 */
+  color: white;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  text-align: center;
+  line-height: 32px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 16px;
+  transition: transform 0.2s;
+  user-select: none;
+}
+
+#smart-fill-btn:hover {
+  transform: scale(1.1);
+  background-color: #3367d6;
+}
+
+/* 简单的 Toast 提示样式 */
+.smart-fill-toast {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  z-index: 1000000;
+  font-size: 14px;
+  animation: fadeOut 2s forwards;
+}
+
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  70% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.smart-fill-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 1000001;
+}
+
+.smart-fill-highlight {
+  position: fixed;
+  border: 2px solid #fbbc05;
+  box-shadow: 0 0 0 2px rgba(251, 188, 5, 0.2), 0 6px 12px rgba(0,0,0,0.15);
+  pointer-events: auto;
+}
+
+.smart-fill-highlight .smart-fill-check {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  width: 20px;
+  height: 20px;
+  background: #fbbc05;
+  color: #000;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.smart-fill-highlight.selected {
+  border-color: #34a853;
+}
+
+.smart-fill-highlight.selected .smart-fill-check {
+  background: #34a853;
+  color: #fff;
+}
+
+.smart-fill-panel {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  color: #333;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  padding: 10px 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  z-index: 1000002;
+}
+
+.smart-fill-title {
+  font-size: 14px;
+}
+
+.smart-fill-confirm {
+  background: #34a853;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.smart-fill-cancel {
+  background: #e0e0e0;
+  color: #333;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
